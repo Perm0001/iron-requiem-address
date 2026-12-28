@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "endpoint_version": 520879,
-  "generated_at": "2026-12-28T17:19:35Z",
-  "expires_at": "2026-12-29T17:19:35Z",
+  "endpoint_version": 520880,
+  "generated_at": "2026-12-28T17:20:12Z",
+  "expires_at": "2026-12-29T17:20:12Z",
   "backend_https_url": "https://galleries-compilation-dedicated-requesting.trycloudflare.com",
   "download_https_url": "https://galleries-compilation-dedicated-requesting.trycloudflare.com/download/pc",
   "dedicated_server_host": "lr-wanna.tun.ply.gg",
@@ -15,6 +15,7 @@
   "public_key_id": "ir-ed25519-v1",
   "temporary": true,
   "allow_temporary": true,
+  "alternate_backend_url_1": "https://generates-convertible-boundaries-east.trycloudflare.com",
   "signature_algorithm": "ed25519",
-  "signature": "3340adfafdacd1c91fc3901458bc9f90bceb301fb48c1ca7d149d97ad39cf856aed1bf8a3ad0da7d0e172997f34c0d7661da291b604d6052d9e378f01083f008"
+  "signature": "a9587b7a2cde83d208b38166cc05e98f3fc55191ce342e3a060757ade25d941e7dd5ae0b3573c4d79b920ff608572b1b5db5ae543a97cdf9f4b7e278e0ba5005"
 }
