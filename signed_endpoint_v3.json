@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "endpoint_version": 520313,
-  "generated_at": "2026-12-28T07:53:52Z",
-  "expires_at": "2026-12-29T07:53:52Z",
+  "endpoint_version": 520328,
+  "generated_at": "2026-12-28T08:08:02Z",
+  "expires_at": "2026-12-29T08:08:02Z",
   "backend_https_url": "https://eliminate-partner-shift-ecommerce.trycloudflare.com",
   "download_https_url": "https://eliminate-partner-shift-ecommerce.trycloudflare.com/download/pc",
   "dedicated_server_host": "lr-wanna.tun.ply.gg",
@@ -17,5 +17,5 @@
   "allow_temporary": true,
   "alternate_backend_url_1": "https://proc-thriller-opening-trade.trycloudflare.com",
   "signature_algorithm": "ed25519",
-  "signature": "4bd9c76423fc63fd06f87e1fde976e57a57f434d7b9382b386015efde67d4e92c1cd9d41aa2abd85473a3f85982194f8c7143be78452d4984652425acc281e09"
+  "signature": "6e5d9007c9a8882311a66c987e37b883b4b232e296bff08d78e58215dbb807e7be02453f74804229ea1884bb0ae80ac090572a82b1b570b9c4489fd5f45bf507"
 }
