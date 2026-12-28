@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "endpoint_version": 520223,
+  "generated_at": "2026-12-28T06:23:55Z",
+  "expires_at": "2026-12-29T06:23:55Z",
+  "backend_https_url": "https://borough-pig-debug-reviews.trycloudflare.com",
+  "download_https_url": "https://borough-pig-debug-reviews.trycloudflare.com/download/pc",
+  "dedicated_server_host": "lr-wanna.tun.ply.gg",
+  "dedicated_server_port": 56989,
+  "dedicated_server_protocol": "enet_udp",
+  "server_id": "KALI_DS_01",
+  "protocol_version": 3,
+  "ticket_version": "ticket_v2",
+  "health_status": "ONLINE",
+  "public_key_id": "ir-ed25519-v1",
+  "temporary": true,
+  "allow_temporary": true,
+  "alternate_backend_url_1": "https://pamela-screening-earliest-pads.trycloudflare.com",
+  "signature_algorithm": "ed25519",
+  "signature": "aee8aaa7e63ad1b21d86c1b48c7f3ee55322a64c5ff17ebb7e0de60195541d5fc754b0ba9bb4b1d836ff98b6484fb07c9ec366b5b420af76cc05b6d9efb41f05"
+}
