@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "endpoint_version": 520328,
-  "generated_at": "2026-12-28T08:08:02Z",
-  "expires_at": "2026-12-29T08:08:02Z",
-  "backend_https_url": "https://eliminate-partner-shift-ecommerce.trycloudflare.com",
-  "download_https_url": "https://eliminate-partner-shift-ecommerce.trycloudflare.com/download/pc",
+  "endpoint_version": 520879,
+  "generated_at": "2026-12-28T17:19:35Z",
+  "expires_at": "2026-12-29T17:19:35Z",
+  "backend_https_url": "https://galleries-compilation-dedicated-requesting.trycloudflare.com",
+  "download_https_url": "https://galleries-compilation-dedicated-requesting.trycloudflare.com/download/pc",
   "dedicated_server_host": "lr-wanna.tun.ply.gg",
   "dedicated_server_port": 56989,
   "dedicated_server_protocol": "enet_udp",
@@ -15,7 +15,6 @@
   "public_key_id": "ir-ed25519-v1",
   "temporary": true,
   "allow_temporary": true,
-  "alternate_backend_url_1": "https://proc-thriller-opening-trade.trycloudflare.com",
   "signature_algorithm": "ed25519",
-  "signature": "6e5d9007c9a8882311a66c987e37b883b4b232e296bff08d78e58215dbb807e7be02453f74804229ea1884bb0ae80ac090572a82b1b570b9c4489fd5f45bf507"
+  "signature": "3340adfafdacd1c91fc3901458bc9f90bceb301fb48c1ca7d149d97ad39cf856aed1bf8a3ad0da7d0e172997f34c0d7661da291b604d6052d9e378f01083f008"
 }
