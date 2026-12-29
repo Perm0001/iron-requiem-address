@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "endpoint_version": 520880,
-  "generated_at": "2026-12-28T17:20:12Z",
-  "expires_at": "2026-12-29T17:20:12Z",
-  "backend_https_url": "https://galleries-compilation-dedicated-requesting.trycloudflare.com",
-  "download_https_url": "https://galleries-compilation-dedicated-requesting.trycloudflare.com/download/pc",
+  "endpoint_version": 521332,
+  "generated_at": "2026-12-29T00:52:21Z",
+  "expires_at": "2026-12-30T00:52:21Z",
+  "backend_https_url": "https://chip-headed-holder-looked.trycloudflare.com",
+  "download_https_url": "https://chip-headed-holder-looked.trycloudflare.com/download/pc",
   "dedicated_server_host": "lr-wanna.tun.ply.gg",
   "dedicated_server_port": 56989,
   "dedicated_server_protocol": "enet_udp",
@@ -15,7 +15,7 @@
   "public_key_id": "ir-ed25519-v1",
   "temporary": true,
   "allow_temporary": true,
-  "alternate_backend_url_1": "https://generates-convertible-boundaries-east.trycloudflare.com",
+  "alternate_backend_url_1": "https://typing-kinda-opera-material.trycloudflare.com",
   "signature_algorithm": "ed25519",
-  "signature": "a9587b7a2cde83d208b38166cc05e98f3fc55191ce342e3a060757ade25d941e7dd5ae0b3573c4d79b920ff608572b1b5db5ae543a97cdf9f4b7e278e0ba5005"
+  "signature": "2ede82fb322ee109e1ab7fcd792491d78ec8d809d46e91045ee4a37ab8ab3afc40182f2591f975c7bf161d8ab39bc0a6b537eb58c407428fe7376c85dc44770a"
 }
