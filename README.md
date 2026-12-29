@@ -2,12 +2,12 @@
 
 <!-- websites: written by the server -->
 
-**เว็บดาวน์โหลดหลักตอนนี้: [IRON REQUIEM: FOUR FRONTS (เกมใหม่) รุ่น 2.2.0](https://galleries-compilation-dedicated-requesting.trycloudflare.com/four-fronts/download.html)**
+**เว็บดาวน์โหลดหลักตอนนี้: [IRON REQUIEM: FOUR FRONTS (เกมใหม่) รุ่น 2.2.0](https://chip-headed-holder-looked.trycloudflare.com/four-fronts/download.html)**
 
 | เว็บ | รุ่น | หน้าเว็บ | หน้าดาวน์โหลด |
 |---|---|---|---|
-| IRON REQUIEM: FOUR FRONTS (เกมใหม่) เว็บหลัก | 2.2.0 | https://galleries-compilation-dedicated-requesting.trycloudflare.com/four-fronts/ | https://galleries-compilation-dedicated-requesting.trycloudflare.com/four-fronts/download.html |
-| IRON REQUIEM (เกมเดิม) เว็บสำรอง | 1.0.7 | https://however-snap-est-grab.trycloudflare.com/ | https://however-snap-est-grab.trycloudflare.com/download/pc |
+| IRON REQUIEM: FOUR FRONTS (เกมใหม่) เว็บหลัก | 2.2.0 | https://chip-headed-holder-looked.trycloudflare.com/four-fronts/ | https://chip-headed-holder-looked.trycloudflare.com/four-fronts/download.html |
+| IRON REQUIEM (เกมเดิม) เว็บสำรอง | 1.0.7 | https://camps-hiking-yukon-roulette.trycloudflare.com/ | https://camps-hiking-yukon-roulette.trycloudflare.com/download/pc |
 
 SHA-256 ของไฟล์ดาวน์โหลด
 
